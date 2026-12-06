@@ -1,5 +1,16 @@
 # whos-behind-that-client
 
+### v1.25.0 (client) | Server: v2.12.0 | Admin: v2.33.0 | Chatbot: v1.2.3.1
+- Redesign, one style across every page: a navy header with the tabs, larger and more readable text (darker greys), roomier cards, section labels and buttons in one family; scores use a blue scale instead of orange and purple
+- Result screen: the answer first — "Serves", the entity, the score and the reason in one card
+- How the score is built: one bar shows how hidden interest, modus operandi and public narrative make up the score, with the arithmetic; weights are read from the server (65/20/15 today), replacing the outdated 55/35/10 labels
+- How this post serves them: the judge's mechanism chain ("the post does → which causes → which advances") shown step by step; it was returned by the server but never displayed
+- What this post leaves out, and Also serves (other primary and secondary entities), as separate cards
+- The post: account, platform and date, the first lines of the text with "Show full post", and what was read from an image, a video transcript or a screenshot in its own block; hashtags as chips; a note when the post was translated for analysis; the internal "[CONTEXT FOR ANALYSIS…]" text is no longer shown
+- How this was judged: what was read, how many political actors Jev screened and shortlisted, which model judged, and the AI-written text meter
+- Post history opens past scans in the same layout
+- Phone: the app name fits on one line, the Analyze button no longer runs past its card, no gap under the tabs
+
 ### v1.23.0 (client) | Server: v2.10.0 | Admin: v2.32.0 | Chatbot: v1.2.3.1
 Built from v1.20.0 (v1.21.x–v1.22.x were dev-only).
 - Screenshot upload: "Upload a screenshot" under the URL box, or paste an image into the URL box, for Facebook and Instagram posts that won't load; counts as one scan
